@@ -1,38 +1,64 @@
-- desc: Network Traffic Analysis Part 1
-  notes: Nothing is due
-  recording_link: https://peralta-edu.zoom.us/rec/share/h06Q-c_37ZelIruO-5N4o2qEN-AWmnPRzoYM3jVt8rfCl6s-bKLeBnxnke_IYnxs.fV1avFDqFMLWYQDt
-  session: October 18
-  slides_link: https://docs.google.com/presentation/d/1K8-aXp_7k6KbUB4M_XiKgP01uUbA1VvZnzPDP6COSjM/edit?usp=sharing
-- desc: Network Traffic Analysis Part 2
-  notes: 'Lab 1 Due at 9am
+- desc: 1 - Network Traffic Analysis, Part 1
+  desc_link: content/cis53/notes/001-intro-and-packets.md
+  notes: 'Lab 1
 
-    Quiz 1 from 1pm till 2:30pm'
-  recording_link: https://peralta-edu.zoom.us/rec/share/cziwzlbtc1ltJL_NQDXfWUoVpegIi7HT-KWgd54YdXn4tmcJbqmM7lnF53bRT72s.4uOk0DBeo2fwi34Z
-  session: October 25
-  slides_link: https://docs.google.com/presentation/d/152Yq0j2BHmsVhNRAzs4zGKgURLVfBuvhCaYzSJizISs/edit?usp=sharing
-- desc: Application Protocols
-  notes: 'Lab 2 Due at 9am
+    Case Study 1'
+  recording_link: https://peralta-edu.zoom.us/rec/share/uOBIOPLfhZYc0RfqbL9mU7P_T3I6Cu_Kff52punL8NGH6zbi2ua-IwJHpEd-9Po.OvtUkiGODXAt7ypO
+  session: 10/23/2026
+  slides_link: https://docs.google.com/presentation/d/1mraXEU45q5b6haOiActvevHWLtF3rjDQ/edit?usp=sharing&ouid=104183323107728003103&rtpof=true&sd=true
+- desc: 2 - Network Traffic Analysis, Part 2
+  desc_link: content/cis53/notes/002-reading-traffic.md
+  notes: 'Lab 1
 
-    Quiz 2 from 1pm till 2:30pm   '
-  recording_link: https://peralta-edu.zoom.us/rec/share/sBJ8QJPOHGfby1lkkbseNqtSvS9k9yYrrgEkAR9mX8q2c9cjjDyaH9ANFxlOoaid.hrgDQdBF3s-tlh51
-  session: November 1
-  slides_link: https://docs.google.com/presentation/d/1aDjIYd32hsS8FIBhZ2_N8sAfqL-XJg0y-kV7Qaknq_8/edit?usp=sharing
-- desc: IDS/IPS, HIDS, SIEM, & Network Architecture for Monitoring
-  notes: Lab 3 Due at 9am, Quiz 3 from 1pm till 2:30pm
-  recording_link: https://peralta-edu.zoom.us/rec/share/uFmL20Rm4IVcEyLqohKzxVfw7fhKLdtHYbIsN-BI0zI0mlPjQGW8z3XSdvkdBVM4.gL6jrZi0aor2e6ND
-  session: November 8
-  slides_link: https://docs.google.com/presentation/d/1TyP7O8eQbagPbY1_F39dIT8nvVawNgKeCEii-CivRQQ/edit?usp=sharing
-- desc: Threat Intelligence, IoCs, Advanced Topics (Packet Crafting, NetFlow, etc.)
-  notes: 'Lab 4 Due at 9am
+    Case Study 2
 
-    Quiz 4 from 1pm till 2:30pm'
-  recording_link: https://peralta-edu.zoom.us/rec/share/wE9DunJI3fEbKYX3no2gSz4-fZfgF_d7r5afPute_s-5bl2K6SMXZKV7pfoBPKfW.qB-wL6T8KOZmNQBS
-  session: November 15
-  slides_link: https://docs.google.com/presentation/d/1fCi5Tz4RdNEphh2tpzXwuA7Zd-e51e185Ss10oSvS7g/edit?usp=sharing
-- desc: Intrusion Detection Challenge
-  notes: 'Lab 5 Due at 9am
+    Quiz 1'
+  recording_link: https://peralta-edu.zoom.us/rec/share/BcZ4Zum35RjIOlruX3wrsi-SG0zqG_SSQTml47Zs9z_dwAaAT7qcleEEq9tmK1pz.2cBsmKZHr01a7ev_
+  session: 10/30/2026
+  slides_link: https://docs.google.com/presentation/d/1r333xiPCg1WTsxwYPTCn-B4SeLXvb_cn/edit?usp=sharing&ouid=104183323107728003103&rtpof=true&sd=true
+- desc: 3 - Application Protocols and Encrypted Traffic
+  desc_link: content/cis53/notes/003-application-protocols.md
+  notes: 'Lab 2
 
-    Quiz 5 from 1pm till 2:30pm'
-  recording_link: https://peralta-edu.zoom.us/rec/share/lS105Q54p0SfhZ6Lc2UtAQWYfu4BXVvAfP7246JUCRe5Bg38ZyoPPLhEgjJtCuQO.oyRspxqdJPdy92LU
-  session: November 22
-  slides_link: https://docs.google.com/presentation/d/1m220-TRvxZ3S4qmtZZavFYfFX12Xs9-SH0WzW4uskTU/edit?usp=sharing
+    Case Study 3
+
+    Quiz 2'
+  recording_link: https://peralta-edu.zoom.us/rec/share/AWcYEyM0xlQZvKWuxeoZCpjSQ6yPQfDnzieVbXC6R5FosRQcBqz7fj3mL-vVfjI1.cYASgCpBZ_KGLw_a
+  session: 11/6/2026
+  slides_link: https://docs.google.com/presentation/d/17kzX0wLX62vMQLgrrzF6UqVxMrcNt-MT/edit?usp=sharing&ouid=104183323107728003103&rtpof=true&sd=true
+- desc: 4 - IDS/IPS, SIEM and Monitoring Architecture
+  desc_link: content/cis53/notes/004-detection-architecture.md
+  notes: 'Lab 3
+
+    Case Study 4
+
+    Quiz 3'
+  recording_link: https://peralta-edu.zoom.us/rec/share/Wqc4NcyqkRXFYq1LcStt72DFyJ0EWvqUg-6McJZ7adN65toU6K18xUzEwZtEvKRq.HUPoOvieiKyS5wdO
+  session: 11/13/2026
+  slides_link: https://docs.google.com/presentation/d/1w8aYrFAQjlMocL_KUMEIGiEDakon9wrM/edit?usp=sharing&ouid=104183323107728003103&rtpof=true&sd=true
+- desc: 5 - Threat Intelligence, Hunting and AI-Assisted Triage
+  desc_link: content/cis53/notes/005-intel-hunting-ai.md
+  notes: 'Lab 4
+
+    Case Study 5
+
+    Quiz 4
+
+    Final (released 12:00 pm)'
+  recording_link: https://peralta-edu.zoom.us/rec/share/q_cyv4YKbR3RVLJvi-KEwGMhSX1LH6cDVBYxmONxX85MWbg41KI45auQR5NSpR5e.hju0WlJO8npCTJfk
+  session: 11/20/2026
+  slides_link: https://docs.google.com/presentation/d/1TWK5GAf1IzZ0YoAQhivwEic4EA9U-5sT/edit?usp=sharing&ouid=104183323107728003103&rtpof=true&sd=true
+- desc: Holiday (Thanksgiving)
+  desc_link: ''
+  notes: ''
+  recording_link: ''
+  session: 11/27/2026
+  slides_link: ''
+- desc: 6 - Student Presentations and Guest Lecture
+  desc_link: content/cis53/notes/006-presentations-and-wrap-up.md
+  notes: 'Presentation Final (in class)
+
+    Final (closes Sun 12/6 11:59 pm)'
+  recording_link: ''
+  session: 12/4/2026
+  slides_link: ''

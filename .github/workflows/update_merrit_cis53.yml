@@ -29,7 +29,7 @@ jobs:
       run: |
         cd data-runners/yaml-datagen
         echo "$GOOGLE_APPLICATION_CREDENTIALS" > google_credentials.json
-        python yaml_datagen.py --credentialspath 'google_credentials.json' --gsheet --input '1kxQDmBNDqme7Nc9l1-DYVv_9yGMLmc4bLENjJDtHYN4' --output '../../_data/merritt-cis53-schedule.yml'
+        python yaml_datagen.py --credentialspath 'google_credentials.json' --gsheet --input '1v9Xrd7mnawfgsAm42dzCNJZwLsuTp20tCfRbTpA1cNE' --sheet 'Schedule' --output '../../_data/merritt-cis53-schedule.yml'
     - name: Commit and push if changed
       run: |
         git config --global user.email "github-actions[bot]@users.noreply.github.com"
