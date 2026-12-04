@@ -1,6 +1,6 @@
 # Holiday Prompt & Pwn Program — Google Form questions
 
-Create a Google Form with these questions, set it to open Dec 7, then paste its `viewform` URL into `winterFormUrl` in `_config.yml`.
+Create a Google Form with these questions, publish it. Its link is already in `winterFormUrl` in `_config.yml`. Applications run Dec 4-10, with short interviews Dec 10-15 (Discord name and other details are collected then).
 
 Description: Holiday Prompt & Pwn: AI red teaming & bug bounty, Dec 15 – Jan 23. 3–6 students. Free, 18+. Remote, with a weekly live class, weekly hacking session, and Discord.
 

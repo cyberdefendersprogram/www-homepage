@@ -20,7 +20,7 @@ instagram: "https://www.instagram.com/cyberdefendersprogram/"
 merritthackapp: "https://docs.google.com/forms/d/e/1FAIpQLSeS0RISc0n2GfI_FA6rBJqiLA-VSG2-PCGNcp1BBH4FNPwJSA/viewform"
 internshipFormEmbed: "https://docs.google.com/forms/d/e/1FAIpQLSc_q_BszhaAAkl_RBKfJfEaL17nHh1dZbGSqTGY7c4IRPZc_Q/viewform?embedded=true"
 internshipFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSc_q_BszhaAAkl_RBKfJfEaL17nHh1dZbGSqTGY7c4IRPZc_Q/viewform"
-winterFormUrl: ""  # set to the Google Form viewform URL when applications open (Dec 7)
+winterFormUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdEpmMOjRuA5IbPxaanbtB88tXGG1XutRWNC23dKP2O-yDfgA/viewform"  # Holiday Prompt & Pwn application form (apps Dec 4-10)
 
 collections:
   workshops:
