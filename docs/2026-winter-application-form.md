@@ -2,7 +2,7 @@
 
 Create a Google Form with these questions, publish it. Its link is already in `winterFormUrl` in `_config.yml`. Applications run Dec 4-10, with short interviews Dec 10-15 (Discord name and other details are collected then).
 
-Description: Holiday Prompt & Pwn: AI red teaming & bug bounty, Dec 15 – Jan 23. 3–6 students. Free, 18+. Remote, with a weekly live class, weekly hacking session, and Discord.
+Description: Holiday Prompt & Pwn: AI red teaming & bug bounty, Dec 15 – Jan 23. 3–6 students. Free, open to anyone 18+, preferably students in security or CS programs. Remote, with a weekly live class, weekly hacking session, and Discord.
 
 ## About you
 1. Full name (short, required)
@@ -25,7 +25,7 @@ Description: Holiday Prompt & Pwn: AI red teaming & bug bounty, Dec 15 – Jan 2
 14. Describe a time AI gave you a wrong or misleading answer, and what you did. (paragraph, required)
 
 ## Availability and commitments
-15. Can you commit about 8–10 hours a week from Dec 15 to Jan 23? (yes / mostly / no, required)
+15. Can you commit about 6–8 hours a week from Dec 15 to Jan 23? (yes / mostly / no, required)
 16. Which times work for a weekly live class and hacking session? (checkboxes: weekday mornings / afternoons / evenings / weekends)
 17. Dates you'll be unavailable (paragraph)
 18. Do you have a laptop that can run a browser, proxy, and terminal tools? (yes/no, required)
